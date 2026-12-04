@@ -229,7 +229,7 @@ async function fazerMIT() {
       document.getElementById("MITPagamento").className = "h4 fw-bold text-success mt-1";
       showSuccessModal("MIT feita com sucesso");
 
-      if(mitType == "1"){
+      if(mitType == "UCOF"){
         setTimeout(() => {
             goToStep(2);
         }, 800);
